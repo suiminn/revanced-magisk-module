@@ -1,5 +1,18 @@
-# ReVanced Magisk Module
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rvc_magisk)
+# ReVanced Magisk Module (Piko fork)
+
+Personal fork of [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) that builds only
+[crimera/piko](https://github.com/crimera/piko) (Morphe) patches:
+
+- **Twitter (NewX)** — stock APK from j-hc's archive.org mirror, `arch = all`
+- **Instagram** — stock APKM mirrored in this repo's [`binaries` release](https://github.com/suiminn/revanced-magisk-module/releases/tag/binaries), `arch = arm64-v8a`
+
+Each app is built as a Magisk/KernelSU module and a non-root APK. The daily CI workflow
+(`.github/workflows/ci.yml`) builds a new release when Piko publishes a new patches tag.
+Releases are published under this repo's [Releases](https://github.com/suiminn/revanced-magisk-module/releases).
+
+---
+
+# ReVanced Magisk Module (upstream README)
 [![CI](https://github.com/j-hc/revanced-magisk-module/actions/workflows/ci.yml/badge.svg?event=schedule)](https://github.com/j-hc/revanced-magisk-module/actions/workflows/ci.yml)
 
 Extensive ReVanced builder  
