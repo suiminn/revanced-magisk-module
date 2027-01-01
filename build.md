@@ -1,3 +1,4 @@
+Instagram: 458.0.0.58.163  
 Twitter: 12.54.3-prod.01  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
@@ -9,3 +10,6 @@ Patches: crimera/piko/patches-3.14.0-dev.3.mpp
 [Changelog](https://github.com/crimera/piko/releases/tag/v3.14.0-dev.3)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    
+
+Skipped:  
+Patches: crimera/piko/patches-3.14.0-dev.3.mpp    
