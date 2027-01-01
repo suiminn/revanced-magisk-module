@@ -3,7 +3,8 @@ parallel-jobs = 1
 
 # Piko (crimera/piko) patches via Morphe CLI.
 # This fork builds only NewX (Twitter/X) and Instagram.
-# Stock APKs come from j-hc's archive.org mirror (Twitter) and APKMirror (Instagram).
+# Patches: Piko defaults only (no included-patches, no excluded-patches).
+# Stock APKs: j-hc's archive.org mirror (Twitter), this repo's 'binaries' release (Instagram).
 
 [Twitter]
 app-name = "Twitter"
@@ -12,7 +13,6 @@ patches-source = "crimera/piko"
 patches-version = "dev"
 rv-brand = "Piko"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
-included-patches = "'NewX: Restore Twitter branding'"
 enable-update-checks = true
 
 # APKMirror returns 403 to CI runners and uptodown needs a browser Turnstile,

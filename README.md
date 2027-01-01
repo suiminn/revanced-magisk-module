@@ -6,7 +6,8 @@ Personal fork of [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-
 - **Twitter (NewX)** — stock APK from j-hc's archive.org mirror, `arch = all`
 - **Instagram** — stock APKM mirrored in this repo's [`binaries` release](https://github.com/suiminn/revanced-magisk-module/releases/tag/binaries), `arch = arm64-v8a`
 
-Each app is built as a Magisk/KernelSU module and a non-root APK. The daily CI workflow
+Each app is built as a Magisk/KernelSU module and a non-root APK, with Piko's default
+(recommended) patches only. The daily CI workflow
 (`.github/workflows/ci.yml`) builds a new release when Piko publishes a new patches tag.
 Releases are published under this repo's [Releases](https://github.com/suiminn/revanced-magisk-module/releases).
 
